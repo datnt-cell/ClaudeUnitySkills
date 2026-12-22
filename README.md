@@ -7,17 +7,18 @@ Bộ skill cho phát triển game Unity và sản xuất âm thanh.
 
 ```
 plugins/
-├── unity/    17 skill – mỗi skill một mảng Unity
+├── unity/    19 skill – mỗi skill một mảng Unity
 └── audio/     3 skill – tạo âm thanh, hậu kỳ, dựng video
 ```
 
-## unity (17)
+## unity (19)
 
 | Skill | Mảng |
 |---|---|
 | `unity-core` | **Bắt đầu ở đây**: kết nối Unity (REST / batch / CLI), test, build, console, định tuyến |
 | `unity-scene` | GameObject, Component, Prefab, Scene |
 | `unity-code` | Kiến trúc code, ScriptableObject, event, save/load, Input, asmdef; checklist thiết kế; tạo script |
+| `unity-clean-code` | Refactor theo sách Clean Code, không đổi hành vi |
 | `unity-ui` | Menu, HUD, settings, uGUI / UI Toolkit |
 | `unity-rendering` | URP, ánh sáng, lightmap, post-processing, material |
 | `unity-shaders` | HLSL, Shader Graph, renderer feature |
@@ -29,6 +30,7 @@ plugins/
 | `unity-game-feel` | Cảm giác chơi, juice, hit stop, shake |
 | `unity-assets-build` | Import, Addressables, YooAsset, HybridCLR, build CI |
 | `unity-performance` | FPS, GC, draw call, Profiler, IL2CPP |
+| `unity-draw-calls` | Giảm draw call, batch, SetPass (URP, mobile, 2D) |
 | `unity-mobile` | Android / iOS |
 | `unity-web` | WebGL |
 | `unity-tween-async` | DOTween, PrimeTween, UniTask |

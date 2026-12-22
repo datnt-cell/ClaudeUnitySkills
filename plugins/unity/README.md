@@ -8,6 +8,7 @@ Claude cũng tự chọn skill dựa trên `description`.
 | `unity-core` | **Bắt đầu ở đây.** Cách nói chuyện với Unity: REST server (Editor đang mở), batch mode, Unity CLI, live editor; test, build, console, lỗi compile, undo/snapshot, sửa YAML khi bí; định tuyến sang các mảng | ✓ |
 | `unity-scene` | GameObject, Component, Prefab, Scene, điều khiển Editor | ✓ |
 | `unity-code` | Kiến trúc code, ScriptableObject vs runtime state, event, save/load, Input System, asmdef, Git; checklist thiết kế (pattern, ADR, blueprint, script review); tạo/sửa script | ✓ |
+| `unity-clean-code` | Refactor C# theo Clean Code (ch.14–17), checklist smell, bẫy Unity; không đổi hành vi | |
 | `unity-ui` | Menu, HUD, settings, uGUI / UI Toolkit, scale theo màn hình, font | ✓ |
 | `unity-rendering` | URP, quality tier, ánh sáng, lightmap/probe, post-processing, material, decal | ✓ |
 | `unity-shaders` | HLSL, Shader Graph, renderer feature, variant, shader cost | ✓ |
@@ -19,6 +20,7 @@ Claude cũng tự chọn skill dựa trên `description`.
 | `unity-game-feel` | Cảm giác chơi: input buffer, coyote, hit stop, shake, juice, rubric chấm | |
 | `unity-assets-build` | Import rule, dọn asset, package, Addressables, YooAsset, HybridCLR, build CI | ✓ |
 | `unity-performance` | FPS, spike, GC, draw call, Profiler, LOD, IL2CPP | ✓ |
+| `unity-draw-calls` | Giảm draw call, batch, SetPass: SRP Batcher, GPU Resident Drawer, atlas, Frame Debugger | |
 | `unity-mobile` | Android/iOS: budget, texture, safe area, AAB/Xcode, IAP, ads | |
 | `unity-web` | WebGL: Build Profiles, nén, hosting, giới hạn trình duyệt | |
 | `unity-tween-async` | DOTween, PrimeTween, UniTask (luật API theo đúng phiên bản) | ✓ |
