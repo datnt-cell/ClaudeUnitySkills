@@ -7,7 +7,7 @@
 
 > **Scope**: this module is about **async code you write into the Unity runtime** — `Update`, coroutines, UniTask, cancellation and lifecycle ownership. It is not about the REST protocol's own async jobs. For `jobId` / polling / `job_status` / `GET /jobs/{id}`, see the `batch` module of `unity-core`.
 
-> **Unity 6+:** the built-in `Awaitable` is the default async model before reaching for UniTask; its ownership rules (tokens, never await twice, main-thread traps) are stance 3 and procedures A6/A7/A14 in [`../../SKILL.md`](../../SKILL.md). UniTask specifics live in `unity-tween-async` → `unitask-design`.
+> **Unity 6+:** the built-in `Awaitable` is the default async model before reaching for UniTask; its ownership rules (tokens, never await twice, main-thread traps) are stance 3 and procedures A6/A7/A14 in [`../../SKILL.md`](../../SKILL.md). API-level `Awaitable` and UniTask rules live in `unity-tween-async` → `unitask-design` (`AWAITABLE.md`).
 
 Use this skill when the user is deciding how runtime work should be scheduled or cleaned up.
 

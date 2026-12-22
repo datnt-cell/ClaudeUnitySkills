@@ -87,7 +87,7 @@ Documentation only — these modules define no REST skills. General architecture
 |--------|-------------|
 | yooasset-design (unity-assets-build) | YooAsset v2.3.18 source-anchored rules (init/default-package shortcuts/playmode/handles/loading/update/filesystem/build/pitfalls) |
 | addressables-design (unity-assets-build) | Addressables dual-version (1.22.3 Unity 2022 / 2.9.1 Unity 6) source-anchored rules (init/handles/loading/scene/update/download/assetref/pitfalls) with migration table |
-| unitask-design (unity-tween-async) | UniTask 2.5.10 source-anchored rules (basics/playerloop/cancellation/composition/conversion/asyncenumerable/triggers/pitfalls) |
+| unitask-design (unity-tween-async) | UniTask 2.5.10 and UnityEngine.Awaitable source-anchored rules (awaitable/basics/playerloop/cancellation/composition/conversion/asyncenumerable/triggers/pitfalls) |
 | dotween-design (unity-tween-async) | DOTween 1.3.015 source-anchored rules (basics/tween/sequence/shortcuts/ease/lifetime/integration/pitfalls) |
 | shadergraph-design (unity-rendering) | ShaderGraph dual-version source-anchored rules (versions/node subset/recipes/pitfalls/review) |
 | yaml-editing (unity-core) | Safe hand-edit rules for serialized YAML (.unity/.prefab/.asset/.meta/ProjectSettings) when REST cannot reach — reference/fileID repair, .meta/GUID safety, ProjectSettings patch, merge conflict |

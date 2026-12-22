@@ -213,7 +213,7 @@ Before writing or refactoring Unity code, **load the relevant advisory module fi
 | `addressables-design` | `InitializeAsync` / `LoadAssetAsync` / `LoadSceneAsync` / `UpdateCatalogs` / `AssetReference` |
 | `dotween-design` | `DOTween.Init` / `DOMove` / `Sequence` / `SetLoops` / `SetLink` / `ToUniTask` |
 | `shadergraph-design` | Graph structure, node chains, SubGraph boundaries, keyword / blackboard layout |
-| `unitask-design` | `async UniTask` / `UniTaskVoid` / `PlayerLoopTiming` / `CancellationToken` / `WhenAll` |
+| `unitask-design` | `async UniTask` / `Awaitable` / `UniTaskVoid` / `PlayerLoopTiming` / `CancellationToken` / `WhenAll` |
 | `yooasset-design` | `ResourcePackage` / `AssetHandle` / `Downloader` / `FileSystem` / `AssetBundleBuilder` |
 | `yaml-editing` | Hand-editing `.unity` / `.prefab` / `.asset` / `.meta` / ProjectSettings YAML when REST cannot reach (compile failure, `.meta`, hidden ProjectSettings fields, merge conflict) |
 

@@ -1,18 +1,19 @@
 ---
 name: unity-unitask-design
-description: Source-anchored design rules for UniTask 2.5.10
+description: Source-anchored design rules for UniTask 2.5.10 and UnityEngine.Awaitable
 ---
 
 ## Triggers
-- Writing or reviewing async UniTask code
+- Writing or reviewing async UniTask or Awaitable code
+- Choosing between Awaitable, UniTask and Task
 - Choosing PlayerLoopTiming
 - Handling CancellationToken
 - Composing WhenAll/WhenAny
-- 编写或审查 async UniTask 代码、选择 PlayerLoopTiming、处理 CancellationToken、组合 WhenAll/WhenAny
+- 编写或审查 async UniTask 代码、选择 PlayerLoopTiming、处理 CancellationToken、组合 WhenAll/WhenAny、使用 Unity Awaitable
 
-# UniTask - Design Rules
+# UniTask and Awaitable - Design Rules
 
-Advisory module. Every rule is distilled from Cysharp UniTask source at:
+Advisory module. For the built-in `UnityEngine.Awaitable` (Unity 2023.1+, no package), read [AWAITABLE.md](AWAITABLE.md); it is sourced from Unity docs. Every UniTask rule is distilled from Cysharp UniTask source at:
 - **2.5.10** — `com.cysharp.unitask@2.5.10` (Unity 2018.4 baseline; actively used with 2022.3 / Unity 6)
 
 Each rule cites a concrete file/line so the reasoning is auditable and the AI does not improvise against stale memory.
@@ -33,9 +34,10 @@ Load before writing or reviewing any of:
 - `this.GetCancellationTokenOnDestroy()`, `GetAsyncStartTrigger()` and other `AsyncTrigger*` extensions
 - `UniTaskCompletionSource` / `UniTaskCompletionSource<T>` manual completion sources
 - `IUniTaskAsyncEnumerable<T>` / `UniTaskAsyncEnumerable` / `AsyncReactiveProperty<T>` / `Channel<T>`
+- `Awaitable` / `Awaitable<T>` / `AwaitableCompletionSource`, `destroyCancellationToken` waits
 - WebGL-specific async code paths where `Task.Run` / `SwitchToThreadPool` are forbidden
 
-## Critical Rule Summary
+## Critical Rule Summary (UniTask)
 
 | # | Rule | Source anchor |
 |---|------|---------------|
@@ -54,6 +56,7 @@ Load before writing or reviewing any of:
 
 | Sub-doc | When to read |
 |---------|--------------|
+| [AWAITABLE.md](AWAITABLE.md) | `UnityEngine.Awaitable`: frame/time/thread waits, await-once pooling, cancellation, `AwaitableCompletionSource`, `AsTask`/`AsUniTask`, choosing vs UniTask/Task |
 | [BASICS.md](BASICS.md) | `UniTask` vs `Task` differences, struct semantics, `UniTaskVoid`, zero-alloc state machine, `AsyncUniTaskMethodBuilder` |
 | [PLAYERLOOP.md](PLAYERLOOP.md) | 16-value `PlayerLoopTiming` table, Yield/NextFrame/Delay/WaitForEndOfFrame/WaitForFixedUpdate, `DelayType`, frame-ordering with legacy coroutines |
 | [CANCELLATION.md](CANCELLATION.md) | `CancellationToken` patterns, `GetCancellationTokenOnDestroy` (3 overloads), `AttachExternalCancellation`, `CancelAfterSlim`, `AddTo`, `OperationCanceledException` flow |

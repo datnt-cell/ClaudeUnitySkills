@@ -1,9 +1,9 @@
 ---
 name: unity-tween-async
-description: "Write DOTween Pro tweens and sequences and UniTask async code in Unity, with version-pinned API rules (DOTween 1.3.015, UniTask 2.5.10) that catch hallucinated or removed APIs and lifetime/cancellation pitfalls. Use for scripted motion, easing, sequences, UI punch, or async/await on the player loop. Tween authoring also runs directly in an open Editor via the UnitySkills REST server."
+description: "Write DOTween Pro tweens and sequences and UniTask or Awaitable async code in Unity, with version-pinned API rules (DOTween 1.3.015, UniTask 2.5.10, UnityEngine.Awaitable) that catch hallucinated or removed APIs and lifetime/cancellation pitfalls. Use for scripted motion, easing, sequences, UI punch, or async/await on the player loop. Tween authoring also runs directly in an open Editor via the UnitySkills REST server."
 license: MIT
 ---
-# Unity tweens and async (DOTween, UniTask)
+# Unity tweens and async (DOTween, UniTask, Awaitable)
 
 > **Layout:** understand → [`references/`](references/) · do it in an open Editor → [`actions/`](actions/) (REST, section below).
 
@@ -22,7 +22,7 @@ Needs the UnitySkills package in the project (REST server on `localhost:8090`-`8
 |---|:---:|---|---|
 | dotween | Mixed* | DOTween Pro DOTweenAnimation editor-time configuration (add/batch/stagger/tune) | [actions/dotween/SKILL.md](actions/dotween/SKILL.md) |
 | dotween-design | — | DOTween 1.3.015 source-anchored rules (advisory, no REST skills) | [references/dotween-design/SKILL.md](references/dotween-design/SKILL.md) |
-| unitask-design | — | UniTask 2.5.10 source-anchored rules: basics/playerloop/cancellation/composition/conversion/asyncenumerable/triggers/pitfalls (advisory, no REST skills) | [references/unitask-design/SKILL.md](references/unitask-design/SKILL.md) |
+| unitask-design | — | UniTask 2.5.10 and UnityEngine.Awaitable source-anchored rules: awaitable/basics/playerloop/cancellation/composition/conversion/asyncenumerable/triggers/pitfalls (advisory, no REST skills) | [references/unitask-design/SKILL.md](references/unitask-design/SKILL.md) |
 
 Mode: SA = runs without grant in every mode, FA = needs a grant under Approval, Mixed = per skill, `*` = has auto-forbidden skills, — = documentation only.
 
