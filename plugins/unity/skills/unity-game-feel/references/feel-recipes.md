@@ -136,7 +136,7 @@ Mixing methods silently is the usual cause of "floaty".
 Animate a **visual child**; keep colliders and the root transform fixed.
 
 ```csharp
-// DOTween / PrimeTween both work; 0.06 s of anticipation, 0.12 s of recovery [added]
+// DOTween; 0.06 s of anticipation, 0.12 s of recovery [added]
 visual.localScale = new Vector3(0.8f, 1.25f, 1f);   // stretch on takeoff
 visual.localScale = new Vector3(1.25f, 0.75f, 1f);  // squash on land
 // then tween back to Vector3.one with an OutBack ease

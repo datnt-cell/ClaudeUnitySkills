@@ -211,7 +211,7 @@ Needs the UnitySkills package in the project (REST server on `localhost:8090`-`8
 
 Mode: SA = runs without grant in every mode, FA = needs a grant under Approval, Mixed = per skill, `*` = has auto-forbidden skills, — = documentation only.
 
-Skills are named `<module>_<verb>` (e.g. `animator_create_controller`, `timeline_add_clip`, `cinemachine_create_vcam`). For tweened/scripted motion instead of Animator/Timeline state machines, see the unity-tween-async skill (DOTween/PrimeTween) instead.
+Skills are named `<module>_<verb>` (e.g. `animator_create_controller`, `timeline_add_clip`, `cinemachine_create_vcam`). For tweened/scripted motion instead of Animator/Timeline state machines, see the unity-tween-async skill (DOTween) instead.
 
 ## References
 

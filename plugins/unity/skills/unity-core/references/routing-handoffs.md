@@ -34,7 +34,7 @@ Each `unity-*` skill holds its knowledge in `references/`, headless/batch code i
 REST modules in `actions/` for edits in an open Editor that runs the UnitySkills server (`GET
 /health` on `localhost:8090`-`8100`). Route by domain first; then pick the channel. Domains with no
 expert layer of their own: `unity-scene` (GameObjects, components, prefabs, scenes) and
-`unity-tween-async` (DOTween, PrimeTween, UniTask). Game feel and juice: `unity-game-feel` (with
+`unity-tween-async` (DOTween, UniTask). Game feel and juice: `unity-game-feel` (with
 `unity-2d` for 2D systems).
 
 ## 2. Seams: items two owners each assumed the other covered

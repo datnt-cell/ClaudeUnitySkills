@@ -76,7 +76,6 @@ Module docs. Start with [./SKILL.md](PROTOCOL.md) for mode switching and schema-
 | addressables (unity-assets-build) | Mixed* | Addressables authoring: group CRUD, asset entry assignment, profile switching, content build (com.unity.addressables, reflection-based) | No |
 | yooasset (unity-assets-build) | Mixed* | YooAsset hot-update: build bundles, Collector CRUD, BuildReport asset/dependency analysis, PlayMode runtime validation, Reporter/Debugger/AssetArtScanner tools | Yes |
 | dotween (unity-tween-async) | Mixed* | DOTween Pro DOTweenAnimation editor-time configuration (add/batch/stagger/tune) | Yes |
-| primetween (unity-tween-async) | Mixed* | PrimeTween Free inspection, factory discovery, and runtime tween/sequence script generation | No |
 | behavior (unity-core) | Mixed | Unity Behavior graph assets, agents, blackboard variables (com.unity.behavior, reflection-based) | Yes |
 | hybridclr (unity-assets-build) | Mixed* | HybridCLR hot-update settings, codegen, DLL compile/copy pipeline (com.code-philosophy.hybridclr, reflection-based) | Yes |
 
@@ -90,7 +89,6 @@ Documentation only — these modules define no REST skills. General architecture
 | addressables-design (unity-assets-build) | Addressables dual-version (1.22.3 Unity 2022 / 2.9.1 Unity 6) source-anchored rules (init/handles/loading/scene/update/download/assetref/pitfalls) with migration table |
 | unitask-design (unity-tween-async) | UniTask 2.5.10 source-anchored rules (basics/playerloop/cancellation/composition/conversion/asyncenumerable/triggers/pitfalls) |
 | dotween-design (unity-tween-async) | DOTween 1.3.015 source-anchored rules (basics/tween/sequence/shortcuts/ease/lifetime/integration/pitfalls) |
-| primetween-design (unity-tween-async) | PrimeTween 1.4.6 source-anchored rules (factories/handles/sequences/cycles/callbacks/lifetime/integration) |
 | shadergraph-design (unity-rendering) | ShaderGraph dual-version source-anchored rules (versions/node subset/recipes/pitfalls/review) |
 | yaml-editing (unity-core) | Safe hand-edit rules for serialized YAML (.unity/.prefab/.asset/.meta/ProjectSettings) when REST cannot reach — reference/fileID repair, .meta/GUID safety, ProjectSettings patch, merge conflict |
 | unity-cli (unity-core) | Experimental Unity CLI on the bound project (opt-in via `Library/UnitySkills/cli_config.json`) — cold start with the Editor closed, headless test/run/build, exit codes, JSON/NDJSON contract, hard DO-NOT list |

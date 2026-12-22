@@ -33,7 +33,7 @@ plugins/
 | `unity-draw-calls` | Giảm draw call, batch, SetPass (URP, mobile, 2D) |
 | `unity-mobile` | Android / iOS |
 | `unity-web` | WebGL |
-| `unity-tween-async` | DOTween, PrimeTween, UniTask |
+| `unity-tween-async` | DOTween, UniTask |
 
 Mọi skill có cùng khuôn:
 

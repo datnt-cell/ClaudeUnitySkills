@@ -23,7 +23,7 @@ Claude cũng tự chọn skill dựa trên `description`.
 | `unity-draw-calls` | Giảm draw call, batch, SetPass: SRP Batcher, GPU Resident Drawer, atlas, Frame Debugger | |
 | `unity-mobile` | Android/iOS: budget, texture, safe area, AAB/Xcode, IAP, ads | |
 | `unity-web` | WebGL: Build Profiles, nén, hosting, giới hạn trình duyệt | |
-| `unity-tween-async` | DOTween, PrimeTween, UniTask (luật API theo đúng phiên bản) | ✓ |
+| `unity-tween-async` | DOTween, UniTask (luật API theo đúng phiên bản) | ✓ |
 
 ## Bên trong mỗi skill: cùng một khuôn
 
