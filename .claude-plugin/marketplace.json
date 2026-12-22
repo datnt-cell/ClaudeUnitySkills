@@ -3,14 +3,14 @@
   "owner": {
     "name": "vantv"
   },
-  "description": "Marketplace skill cho phát triển game Unity và sản xuất âm thanh — mỗi mảng là một skill (2 plugin, 20 skill).",
+  "description": "Marketplace skill cho phát triển game Unity và sản xuất âm thanh — mỗi mảng là một skill (2 plugin, 21 skill).",
   "plugins": [
     {
       "name": "unity",
       "source": "./plugins/unity",
-      "description": "Mỗi mảng phát triển game Unity là một skill: core (kết nối Unity qua REST/batch/CLI, test, build), scene, code, UI, rendering, shaders, VFX, animation, 2D, gameplay, world, game feel, assets & build, performance, mobile, web, tween & async. Mỗi skill gồm kiến thức chuyên gia đo lường được (references/), thao tác trực tiếp trong Editor đang mở qua REST server UnitySkills (actions/) và code chạy headless/batch (scripts/).",
-      "displayName": "Unity – bộ skill theo mảng (17 skill)",
-      "version": "2.0.0",
+      "description": "Mỗi mảng phát triển game Unity là một skill: core (kết nối Unity qua REST/batch/CLI, test, build), scene, code, UI, rendering, shaders, VFX, animation, 2D, gameplay, world, game feel, assets & build, performance, draw calls, mobile, web, tween & async. Mỗi skill gồm kiến thức chuyên gia đo lường được (references/), thao tác trực tiếp trong Editor đang mở qua REST server UnitySkills (actions/) và code chạy headless/batch (scripts/).",
+      "displayName": "Unity – bộ skill theo mảng (18 skill)",
+      "version": "2.1.0",
       "author": {
         "name": "vantv"
       },

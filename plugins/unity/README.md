@@ -19,6 +19,7 @@ Claude cũng tự chọn skill dựa trên `description`.
 | `unity-game-feel` | Cảm giác chơi: input buffer, coyote, hit stop, shake, juice, rubric chấm | |
 | `unity-assets-build` | Import rule, dọn asset, package, Addressables, YooAsset, HybridCLR, build CI | ✓ |
 | `unity-performance` | FPS, spike, GC, draw call, Profiler, LOD, IL2CPP | ✓ |
+| `unity-draw-calls` | Giảm draw call, batch, SetPass: SRP Batcher, GPU Resident Drawer, atlas, Frame Debugger | |
 | `unity-mobile` | Android/iOS: budget, texture, safe area, AAB/Xcode, IAP, ads | |
 | `unity-web` | WebGL: Build Profiles, nén, hosting, giới hạn trình duyệt | |
 | `unity-tween-async` | DOTween, PrimeTween, UniTask (luật API theo đúng phiên bản) | ✓ |

@@ -18,6 +18,7 @@ packet. Specialists never receive a vague brief and never hand back a claim with
 | physics, character controller, enemy AI, NavMesh, state machine, DOTS, multiplayer, Netcode, audio                                                                | unity-gameplay            | unity-animation, unity-performance                        |
 | import pipeline, AssetPostprocessor, Addressables, batch mode, Build Profiles, CI, "make a command-line build", tests                                             | unity-assets-build | the lead (channels, toolkit)                                                |
 | "my game stutters", fps, Profiler, memory, GC, draw calls, batching, LOD, build size, IL2CPP                                                                      | unity-performance         | the owner of the hot spot                                                   |
+| reduce draw calls, batches, SetPass, "why are these not batching" | unity-draw-calls | unity-performance, unity-2d |
 | Android, iOS, phones, thermal, touch, safe area, signing, Google Play, App Store, ads, IAP                                                                        | unity-mobile              | unity-performance, unity-ui                               |
 | WebGL, Web build, itch.io, compression, server headers, WebGPU, JavaScript interop, portals                                                                       | unity-web                 | unity-performance                                                  |
 
