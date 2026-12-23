@@ -1,6 +1,6 @@
 ---
 name: unity-core
-description: "Start here whenever a task drives the Unity Editor. Covers both ways to talk to Unity: the UnitySkills REST server inside an open Editor (localhost:8090-8100; health check, operating mode, dryRun gate, batch, error codes, guide mode) and headless batch mode, -executeMethod jobs, the Unity CLI and MCP servers with the ut_* Python toolkit and AgentKit. Also the Test Framework, command-line builds, console and compile errors, undo history, task snapshots, bookmarks, project settings, and hand-editing YAML (.unity/.prefab/.meta) as a last resort. Use when a batch run fails silently, 'Scripts have compiler errors', a capture comes back black or pink, a result must be proven with numbers and a frame, or a Unity brief must be routed to the right unity-* domain skill."
+description: "Start here whenever a task drives the Unity Editor: UnitySkills REST server (localhost:8090-8100), batch mode, Unity CLI/MCP, tests, command-line builds, console and compile errors, undo history, project settings, YAML hand-edits as last resort; also routes to the right unity-* skill."
 license: MIT
 ---
 

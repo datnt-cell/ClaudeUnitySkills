@@ -1,6 +1,6 @@
 ---
 name: unity-performance
-description: "Use when a Unity 6.3 game is slow or stutters: low fps, frame spikes, hitches when entering areas or on first effects, GC spikes, too many draw calls or SetPass calls, CPU vs GPU bound questions, Profiler, Profile Analyzer, Memory Profiler, Frame Debugger or Project Auditor work (a task only about lowering draw calls: unity-draw-calls), GPU Resident Drawer or SRP Batcher setup, LOD and Mesh LOD, shader warm-up and variants, memory or VRAM budgets, IL2CPP and build size, or proving a fix with numbers from a player. Also reads Profiler stats from an open Editor via the UnitySkills REST server."
+description: "Unity 6.3 is slow or stutters: low fps, spikes, hitches, GC, memory, CPU vs GPU bound, Profiler and Frame Debugger, LOD, shader warm-up, IL2CPP and build size, proving a fix with numbers. A task only about draw calls is unity-draw-calls."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: unity-assets-build
-description: "Use when automating a Unity 6.3 content pipeline or build: importing an art drop (FBX, PNG) with AssetPostprocessor rules and naming conventions, generating prefabs or editing scenes from script with correct Undo and SetDirty, Addressables groups, labels and content builds, content-validation tests, batch-mode, command-line or CI builds (Build Profiles, GameCI, GitHub Actions, Accelerator), editor tools; or when textures import wrong or reimport every run, a scripted edit vanishes, bundles duplicate assets, a batch build ignores its defines, or CI cannot activate Unity. Also manages importers, unused or duplicate assets, UPM packages, Addressables groups, YooAsset collectors and HybridCLR builds directly in an open Editor via the UnitySkills REST server, with version-pinned rules for Addressables and YooAsset."
+description: "Unity 6.3 content pipeline and builds: art import rules, scripted scene/prefab edits, Addressables, YooAsset, HybridCLR, UPM, unused or duplicate assets, batch-mode and CI builds; textures reimporting, edits that vanish, CI activation failures. Also works in an open Editor via UnitySkills REST."
 license: MIT
 ---
 

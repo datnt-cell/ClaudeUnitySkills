@@ -1,6 +1,6 @@
 ---
 name: unity-animation
-description: "Use when a Unity 6.3 task involves character animation or cameras: Mixamo or mocap humanoid import and retargeting, Animator Controllers, blend trees, layers and avatar masks, root motion, foot sliding, IK and Animation Rigging, Playables, Timeline cutscenes, custom tracks and markers, Cinemachine 3 cameras, camera jitter, flipping blends or cameras hitting walls; or when clips import with no animation, a character T-poses, an idle drifts, feet slide or the head misses its aim target. Also builds Animator controllers, Timeline tracks and Cinemachine cameras directly in an open Editor via the UnitySkills REST server."
+description: "Unity 6.3 character animation and cameras: humanoid import and retargeting, Animator, blend trees, root motion, IK, Playables, Timeline, Cinemachine 3; T-pose, clips import empty, foot sliding, camera jitter or clipping. Also edits them in an open Editor via UnitySkills REST."
 license: MIT
 ---
 

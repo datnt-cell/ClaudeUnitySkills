@@ -1,6 +1,6 @@
 ---
 name: unity-vfx
-description: "Use when making or fixing real-time VFX in Unity 6.3: explosions, fireballs, projectiles with muzzle, trail and impact, spells, slashes, shockwaves, smoke, sparks, Particle System (Shuriken) or VFX Graph ('VFX Graph explosion', 'particles look bad', 'effect kills fps on mobile', 'too much overdraw'), mesh effects with scrolling textures, an uber VFX shader with LUT ramps, Custom Data and custom vertex streams, flipbooks and VFX textures, pink particles after URP upgrade, VFX budgets and readability."
+description: "Unity 6.3 real-time VFX: explosions, projectiles, spells, smoke, Particle System and VFX Graph, scrolling-texture mesh effects, VFX shaders, flipbooks; particles look bad or pink, overdraw, fps drops, VFX budgets and readability."
 license: MIT
 ---
 

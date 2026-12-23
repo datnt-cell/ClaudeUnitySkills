@@ -1,6 +1,6 @@
 ---
 name: unity-ui
-description: "Use when building or fixing game UI in Unity 6.3: main menu, settings screen (resolution, quality, volume, key rebinding), HUD, health bar, minimap frame; choosing uGUI or UI Toolkit or mixing both; 'UI scales wrong on phones', portrait to 4K, Canvas Scaler, anchors, layout groups collapsing, sort order, UXML/USS, data binding, TextMeshPro or UI Toolkit fonts missing glyphs, localized menus, gamepad navigation, UI draw calls, canvas rebuild spikes, UI tests, or capturing UI to check it. Also builds UGUI and UI Toolkit elements directly in an open Editor via the UnitySkills REST server."
+description: "Unity 6.3 game UI with uGUI or UI Toolkit: menus, settings, HUD, scaling and anchors, layout groups, TMP and missing glyphs, localization, gamepad navigation, UI draw calls and rebuild spikes. Also builds UI in an open Editor via UnitySkills REST."
 license: MIT
 ---
 
@@ -153,6 +153,8 @@ across levels; the budget (default: idle HUD adds no GC, 1 batch, 0 panel change
 | Atlas rotation or tight packing on UI            | upside-down or bleeding icons                        | untick both                                        |
 | TMP fallback expected in UI Toolkit              | tofu in the HUD                                      | Panel Text Settings fallbacks, `UitkGlyphs`        |
 | Code-filled drop-down                            | stays English after a locale switch                  | refill on the locale event                         |
+| Auto Size on a changing counter                  | layout repeated on every change                      | fixed size; `references/tmp-and-localization.md`   |
+| Saved locale selector below the system one       | language choice lost on restart                      | Player Pref selector on top                        |
 | Class-only `[GeneratePropertyBag]`               | reflection bindings                                  | plus `[assembly: GeneratePropertyBagsForAssembly]` |
 | display none for a screen hidden minutes         | binding cost keeps running                           | `RemoveFromHierarchy`                              |
 | One USS error                                    | whole sheet dropped, UI unstyled                     | `ImportReport` rules > 0                           |
@@ -212,6 +214,8 @@ For simple one-off UI tweaks, guidance mode (talking the user through Inspector/
 
 ## References
 
+- [`references/tmp-and-localization.md`](references/tmp-and-localization.md): TMP atlas modes, font
+  build size, SDF settings, Auto Size; Localization package setup, table scripting, Addressables.
 - [`references/procedures.md`](references/procedures.md): twenty-one agent procedures with full
   calls, live tests and recorded results.
 - [`references/expert-notes.md`](references/expert-notes.md): principles by expert with timestamps,

@@ -1,5 +1,5 @@
 ---
-name: unity-ui
+name: unity-ugui
 description: Create and lay out Unity UGUI screens
 ---
 

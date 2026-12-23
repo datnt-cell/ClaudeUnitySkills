@@ -1,6 +1,6 @@
 ---
 name: unity-mobile
-description: "Use when a Unity 6.3 game targets Android or iOS: phone frame budget, overheating after 20 minutes, 'my game stutters on phones', ASTC or ETC2 textures, audio import, URP mobile settings, touch controls, on-screen joystick, UI under the notch or safe area, slow startup, ANRs, 'Android build fails', AAB, keystore signing, target API 36, Google Play upload, iOS Xcode export or archive, privacy manifest, app size, in-app purchases (IAP 5), rewarded ads (LevelPlay), ad consent."
+description: "Unity 6.3 on Android/iOS: phone frame budget and overheating, ASTC/ETC2, URP mobile settings, touch and safe area, startup and ANR, AAB signing and Google Play, Xcode and privacy manifest, app size, IAP, rewarded ads and consent."
 license: MIT
 ---
 
@@ -203,6 +203,10 @@ OpenGLES3, Minimal stripping to start.
   observations, and where sources disagree.
 - [`references/procedures.md`](references/procedures.md): M1 to M13 as copyable calls, each with its
   live test and recorded result.
+- [`references/audio-runtime.md`](references/audio-runtime.md): stereo on 3D, PCM size, load flags,
+  DSP buffer, mixer cost.
+- [`references/iap5-stores.md`](references/iap5-stores.md): subscription status, purchase date,
+  account change, store extensions, promoted purchases, obfuscated account ids.
 - [`references/critique.md`](references/critique.md): the rubric to judge budgets, tiers, assets,
   UI, builds, money code and hand-overs.
 - [`references/gui-paths.md`](references/gui-paths.md): the same tasks through Unity, Xcode and

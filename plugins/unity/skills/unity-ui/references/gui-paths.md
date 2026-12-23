@@ -73,7 +73,7 @@ GUI windows during tests).
 
 ## Localization
 
-- Window > Asset Management > Localization Tables [verify]; right-click a TMP component header >
+- Window > Asset Management > Localization Tables; right-click a TMP component header >
   Localize; Play mode locale drop-down in the Game view toolbar (Imphenzia, NFn74l2WA_8). Drop-downs
   filled in code are not reached by Localize: switch the locale in Play mode and look at them.
 - Font Asset Creator: Window > TextMeshPro > Font Asset Creator; same sampling point size and

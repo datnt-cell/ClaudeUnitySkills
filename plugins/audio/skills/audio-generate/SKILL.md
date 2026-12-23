@@ -1,6 +1,6 @@
 ---
 name: audio-generate
-description: "Use when generating or editing audio on Scenario via MCP: music and full songs with sung vocals from lyrics, instrumentals, covers and restyles, repainting a section, stems, game SFX, foley, ambience, loops, voiceover, narration, TTS with emotion tags, dubbing, voice cloning and re-voicing, speech isolation, scoring a video, transcription; choosing among ElevenLabs, ACE-Step, MiniMax Music and Sonilo models; or connecting to Scenario MCP itself (auth, scopes, credits, jobs, uploads, downloads)."
+description: "Generate or edit audio on Scenario via MCP (ElevenLabs, ACE-Step, MiniMax Music, Sonilo): music, songs, covers, stems, SFX, ambience, TTS, dubbing, voice cloning, speech isolation, video scoring, transcription; or connect to Scenario MCP (auth, credits, jobs). Mixing and delivery is audio-post."
 license: MIT
 ---
 

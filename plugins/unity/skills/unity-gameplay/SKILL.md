@@ -1,6 +1,6 @@
 ---
 name: unity-gameplay
-description: "Use when building or debugging Unity gameplay systems: enemy AI that patrols, chases and attacks, NavMesh baking and agents (AI Navigation 2), feet sliding on agents, state machines or behavior trees, physics projectiles that tunnel, the physics spiral, layers and the collision matrix, CharacterController vs Rigidbody characters, object pooling, 'hundreds of enemies', DOTS, Burst or Jobs decisions, Netcode for GameObjects multiplayer, audio mixers, snapshots, volume sliders and 3D combat sounds. Also runs raycasts, NavMesh bakes and Unity Behavior graphs directly in an open Editor via the UnitySkills REST server."
+description: "Unity gameplay systems: enemy AI, state machines and behavior trees, NavMesh, physics and tunneling projectiles, collision matrix, character controllers, pooling, DOTS/Jobs, Netcode, audio mixers and 3D sound. Also runs raycasts, bakes and Behavior graphs via UnitySkills REST."
 license: MIT
 ---
 

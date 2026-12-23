@@ -1,6 +1,6 @@
 ---
 name: audio-post
-description: "Use when generated or recorded audio must become a finished, mixed, game-ready set: picking takes, gain staging and loudness targets, seamless loops, crossfades and transitions, layering music/ambience/SFX/voice with ducking, stem and file naming, mono versus stereo decisions, Unity AudioSource import settings, AudioMixer groups and snapshots, Audio Random Container variations, and a delivery QA checklist. Triggers also include 'ghép âm thanh', 'mix lại', 'audio bị rè/chồng tiếng', 'vòng lặp bị giật', 'loop bị click', 'âm lượng không đều', 'âm thanh trong Unity nghe nhỏ', 'nhiều tiếng quá chồng'."
+description: "Turn generated or recorded audio into a game-ready set: takes, loudness, seamless loops, crossfades, ducking, naming, Unity AudioSource/AudioMixer settings, delivery QA. Use for 'ghép âm thanh', 'mix lại', 'audio bị rè/chồng tiếng', 'loop bị click', 'âm lượng không đều', 'âm thanh trong Unity nghe nhỏ'."
 license: MIT
 ---
 

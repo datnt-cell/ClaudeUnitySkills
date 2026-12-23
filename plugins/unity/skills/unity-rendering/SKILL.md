@@ -1,6 +1,6 @@
 ---
 name: unity-rendering
-description: "Use when setting up URP (or choosing URP vs HDRP), configuring URP assets and quality tiers for PC and phones, lighting a stylized or realistic Unity scene (sun, sky, baked or mixed lightmaps, Shadowmask, Adaptive Probe Volumes, reflection probes), or fixing blurry shadows, light leaks, gray bakes, washed-out images, tonemapping and grading, bloom too expensive on mobile, TAA, STP or MSAA choices, GPU Resident Drawer setup, shader warm-up hitches, or a custom shader that vanished or lost its baked light. Also edits materials, lights, volumes, post-processing, URP assets and decals directly in an open Editor via the UnitySkills REST server."
+description: "Unity 6.3 URP rendering: pipeline and quality setup, lighting, lightmaps, APV, reflections, post-processing, AA/upscaling, materials, decals; blurry shadows, light leaks, gray bakes, washed-out images. Also edits these in an open Editor via UnitySkills REST. Writing shaders is unity-shaders."
 license: MIT
 ---
 

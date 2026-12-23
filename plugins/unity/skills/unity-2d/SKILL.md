@@ -1,6 +1,6 @@
 ---
 name: unity-2d
-description: "Use when building a 2D game in Unity 6.3 URP: pixel-art or HD sprite import and PPU, sprite atlases, Tilemaps, Rule Tiles and reskins, the 2D Renderer and 2D lights with normal maps, 2D animation, a platformer or top-down controller ('make a platformer controller that feels good', coyote time, jump buffer, one-way platforms, spikes), Pixel Perfect Camera, a follow or room camera, hit stop and screen shake; or when pixel art looks blurry or shimmers, tiles show seams, 2D lights do nothing or cost too much, the jump feels floaty, or the camera loses the player when falling. Genre-agnostic feel tuning (juice layering, impact, shake accessibility, feel audit) is unity-game-feel."
+description: "Unity 6.3 URP 2D: sprite import and PPU, atlases, Tilemaps and Rule Tiles, 2D lights, 2D animation, platformer or top-down controller, Pixel Perfect and follow cameras; blurry or shimmering pixel art, tile seams, lights doing nothing, floaty jump. Genre-agnostic feel tuning is unity-game-feel."
 license: MIT
 ---
 
@@ -190,6 +190,8 @@ platforms; input devices. Then `ut_2d.project(P)`.
 ## References
 
 - `references/procedures.md`: procedures P0 to P14, Unity APIs, live tests, measured results.
+- [`references/mobile-seams-atlas-tiles.md`](references/mobile-seams-atlas-tiles.md): tile seams, UI
+  blur, jitter, atlas variants and late binding, Tile Palette from code, hex/isometric, 47-tile rules.
 - [`references/expert-notes.md`](references/expert-notes.md): principles by expert, timestamps,
   deciding conditions.
 - [`references/critique.md`](references/critique.md): the rubric (import, atlases, tiles, lights,

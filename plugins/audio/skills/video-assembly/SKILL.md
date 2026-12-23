@@ -1,6 +1,6 @@
 ---
 name: video-assembly
-description: "Use when generated clips must become a finished video on Scenario via MCP: cutting a shot list together, laying a timeline, concatenating with transitions, overlaying a logo or title card, adding a music bed or voiceover, burning in or exporting captions and subtitles, trimming and splitting, or producing vertical and square variants of one master. Keywords: edit, assemble, stitch, concat, compositor, timeline, layers, overlay, captions, SRT, ad, UGC, social cut."
+description: "Assemble generated clips into a finished video on Scenario via MCP: timeline, concat with transitions, logo or title overlay, music and voiceover, captions/SRT, trim, split, vertical and square variants. Keywords: edit, stitch, compositor, ad, UGC, social cut."
 license: MIT
 ---
 

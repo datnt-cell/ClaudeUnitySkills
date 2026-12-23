@@ -1,6 +1,6 @@
 ---
 name: unity-world
-description: "Use when building a Unity 6.3 level or open world: terrain from code or heightmaps, procedural islands, erosion, splat and foliage rules, trees and grass, ProBuilder graybox, level gym, modular kit and prefab placement, set dressing, landmarks and player guidance, the island's edge, spline roads, WFC, fog, additive scene streaming, or a world that hitches, pops in, leaks memory or runs slow on mobile. Keywords: Terrain, TerrainData, ProBuilder, blockout, graybox, modular kit, NavMesh, LoadSceneAsync, open world. Also creates and paints Terrain and edits ProBuilder meshes directly in an open Editor via the UnitySkills REST server."
+description: "Unity 6.3 levels and open worlds: terrain and procedural generation, foliage, ProBuilder graybox, modular kits, set dressing, splines, WFC, additive streaming; hitches, pop-in, memory growth. Also edits Terrain and ProBuilder in an open Editor via UnitySkills REST."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: unity-code
-description: "Use when structuring Unity 6.3 C# code: ScriptableObject data vs runtime state, events and services, inventory, health, save and load, Input System actions and key rebinding, async with Awaitable, assembly definitions, Enter Play Mode and domain reload, .meta files, Git, Smart Merge and LFS. Also when 'my save works in the Editor but not in the build', statics keep values on the second Play, events fire twice or never, an await runs after its object died, rebinds are lost on relaunch, a renamed class loses its data, a scene merge breaks. Also for design-time planning and review without running Unity: scouting an existing project, module boundaries, MonoBehaviour vs plain C# roles, pattern choice, testability seams, ADRs, small-game blueprints, scene wiring contracts, Inspector authoring UX. Also writes C# scripts and ScriptableObject assets directly in an open Editor via the UnitySkills REST server."
+description: "Unity 6.3 C# architecture: ScriptableObject data, events, save/load, Input System, Awaitable, asmdef, Git/Smart Merge/LFS, design review and ADRs; save fails in build, statics persist between Plays, events fire twice. Also writes scripts and SOs in an open Editor via UnitySkills REST."
 license: MIT
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: unity-scene
+name: unity-scene-management
 description: Manage Unity scenes
 ---
 

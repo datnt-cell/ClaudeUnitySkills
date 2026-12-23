@@ -1,6 +1,6 @@
 ---
 name: unity-clean-code
-description: Refactor một file / class C# Unity theo sách Clean Code (Robert C. Martin) - chương 14 Successive Refinement, 15 JUnit Internals, 16 Refactoring SerialDate, 17 Smells and Heuristics - mà KHÔNG đổi hành vi. Gồm quy trình đọc-phê-bình → lưới an toàn → refactor từng bước nhỏ, bảng smell (C/E/F/G/N/T) kèm ví dụ C#/Unity, bẫy riêng của Unity (null giả, SerializeField, Odin Button, UnityEvent gọi theo tên). Dùng khi user nói "áp dụng clean code", "tối ưu lại theo clean code", "refactor file này", "successive refinement", "JUnit internals", "refactoring SerialDate", "smells and heuristics", "dọn code cho sạch", "code smell", "làm sạch class này".
+description: "Refactor file/class C# Unity theo Clean Code (ch. 14–17) mà KHÔNG đổi hành vi: phê bình, lưới an toàn, sửa từng bước nhỏ, bảng smell, bẫy riêng Unity. Dùng khi user nói \"clean code\", \"refactor file này\", \"code smell\", \"dọn code cho sạch\", \"làm sạch class này\", \"successive refinement\"."
 license: MIT
 ---
 

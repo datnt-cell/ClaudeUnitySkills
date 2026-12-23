@@ -1,6 +1,6 @@
 ---
 name: unity-game-feel
-description: "Use when a Unity game must feel better rather than merely work: 'the jump feels floaty', 'combat has no impact', 'it feels unresponsive', 'add juice', 'the camera loses the player', 'the drop feels bad', 'shake is too much / makes me sick'. Covers input latency and buffering, coyote time and jump buffer, variable jump height, fall clamp, apex hang, corner correction, hazard hitbox forgiveness, camera follow bias and asymmetric fall damping, camera kick, hit stop, screen shake, layered impact feedback with VFX, audio and UI, and per-feature accessibility opt-outs. Also use for tuning passes on an existing controller (cảm giác chơi, độ nhạy, game feel, juice, phản hồi va chạm) before or after a playtest."
+description: "Make a Unity game feel better: floaty jump, unresponsive input, weak impact, juice, hit stop, screen shake, camera follow, coyote time and jump buffer, forgiveness, accessibility opt-outs. Use for 'cảm giác chơi', 'độ nhạy', 'game feel', 'juice', 'phản hồi va chạm'."
 license: MIT
 ---
 

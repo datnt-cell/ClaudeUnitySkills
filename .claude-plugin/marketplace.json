@@ -10,7 +10,7 @@
       "source": "./plugins/unity",
       "description": "Mỗi mảng phát triển game Unity là một skill: core (kết nối Unity qua REST/batch/CLI, test, build), scene, code, clean code, UI, rendering, shaders, VFX, animation, 2D, gameplay, world, game feel, assets & build, performance, draw calls, mobile, web, tween & async. Mỗi skill gồm kiến thức chuyên gia đo lường được (references/), thao tác trực tiếp trong Editor đang mở qua REST server UnitySkills (actions/) và code chạy headless/batch (scripts/).",
       "displayName": "Unity – bộ skill theo mảng (19 skill)",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "author": {
         "name": "vantv"
       },
@@ -22,7 +22,7 @@
       "source": "./plugins/audio",
       "description": "Tạo và biên tập âm thanh qua Scenario MCP (nhạc, bài hát có vocal, SFX, foley, ambience, TTS, lồng tiếng, đổi giọng, tách stem, chấm nhạc cho video; các họ model ElevenLabs / ACE-Step / MiniMax Music / Sonilo là tài liệu tham chiếu bên trong), hậu kỳ ra bộ âm thanh hoàn chỉnh cho game (loudness, loop, crossfade, đặt tên, import Unity, AudioMixer) và dựng video từ clip.",
       "displayName": "Âm thanh – tạo, hậu kỳ, dựng video (3 skill)",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "author": {
         "name": "vantv"
       },

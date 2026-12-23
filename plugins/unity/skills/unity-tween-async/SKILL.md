@@ -1,6 +1,6 @@
 ---
 name: unity-tween-async
-description: "Write DOTween Pro tweens and sequences and UniTask or Awaitable async code in Unity, with version-pinned API rules (DOTween 1.3.015, UniTask 2.5.10, UnityEngine.Awaitable) that catch hallucinated or removed APIs and lifetime/cancellation pitfalls. Use for scripted motion, easing, sequences, UI punch, or async/await on the player loop. Tween authoring also runs directly in an open Editor via the UnitySkills REST server."
+description: "DOTween Pro and UniTask/Awaitable in Unity with version-pinned API rules that catch hallucinated APIs and cancellation pitfalls: tweens, sequences, easing, UI punch, async on the player loop. Tween authoring also runs via UnitySkills REST."
 license: MIT
 ---
 # Unity tweens and async (DOTween, UniTask, Awaitable)

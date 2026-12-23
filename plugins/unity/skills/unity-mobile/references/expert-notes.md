@@ -263,8 +263,10 @@ source list with credentials: `sources.md`.
   come localized from the store).
 - LevelPlay 9.5.1 privacy, read from its source: `LevelPlayPrivacySettings.SetGDPRConsent(bool)`,
   `SetGDPRConsents(Dictionary<string,bool>)`, `SetCCPA(bool)`, `SetCOPPA(bool)`;
-  `LevelPlay.SetConsent(bool)` is `[Obsolete]`. The docs ask for "the regulation (privacy) methods"
-  on iOS (§ Step 4) and IAP 5.4 processes Developer Data under the `UnityConsent` module. Setting
+  `LevelPlay.SetConsent(bool)` is `[Obsolete]`. `SetGDPRConsents` is `[Obsolete]` too ("Use
+  SetGDPRConsent() instead", 9.5.1 package source, re-read 2026-12-23); LevelPlay's regulation page
+  shows the per-network map only for 9.4.0 and `SetGDPRConsent` for 9.5.0+. The docs ask for "the
+  regulation (privacy) methods" on iOS (§ Step 4) and IAP 5.4 processes Developer Data under the `UnityConsent` module. Setting
   the flags before `LevelPlay.Init` so the first request carries them is [added].
 - Version conflict (deltas § 1.3, § 12): 6000.3.21f1's manifest defaults are IAP 4.15.1 and
   LevelPlay 8.10.1 while the docs and the live Manual are IAP 5.4.3 and LevelPlay 9.5.1: add
