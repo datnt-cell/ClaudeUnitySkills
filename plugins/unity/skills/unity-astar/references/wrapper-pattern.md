@@ -27,6 +27,7 @@ public interface INavAgent
     void SearchPath();
     void FollowPath(List<Vector3> points, bool updateDestination = true);   // ABPath.FakePath
     void ClearPath();
+    void SetAutoRepath(bool enabled);   // off before FollowPath and before a full stop
     void AllowTags(int tagMask);
     bool TryFindPath(Vector3 from, Vector3 to, out List<Vector3> points);
 }
@@ -45,6 +46,9 @@ public static class NavFactory
 
 Rules that keep it working:
 
+- Never leave `FollowPath` or "stop" at the mercy of the prefab's `autoRepath`: either the wrapper
+  sets it, or the prefab rule (`Never`) is written down next to the interface.
+- Set `Destination` and call `SearchPath` together, or arrival reads the old path.
 - Read `AstarPath.active` on every call. Each map prefab owns an `AstarPath`, so changing map
   changes the graph.
 - Expose tags as `int` masks, never `PathfindingTag` or `GraphNode`.
@@ -54,4 +58,7 @@ Rules that keep it working:
   A game mode with its own assembly or folder gets its own small interface rather than growing the
   shared one.
 - For async requests add a separate requester (`TryRequestPath`, `Cancel`, `IsPending`) wrapping
-  `seeker.StartPath`, as in [movement-and-paths.md](movement-and-paths.md).
+  `seeker.StartPath`, as in [movement-and-paths.md](movement-and-paths.md). Only for objects that
+  have no movement script: sharing a Seeker leaves the agent stuck in `pathPending`.
+- The `Navigation` folder of a game mode with its own asmdef must reference
+  `AstarPathfindingProject`, `PackageTools` and `Drawing`.

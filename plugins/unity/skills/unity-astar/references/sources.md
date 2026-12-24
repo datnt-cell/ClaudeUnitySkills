@@ -22,4 +22,4 @@ The installed package is the authority: `CHANGELOG.md` and the XML comments in t
 5.4 renames that break old snippets: `NNConstraint` → `NearestNodeConstraint` (struct);
 `path.enabledTags` → `path.traversalConstraint.tags`; `path.tagPenalties` →
 `path.traversalCosts.tagEntryCosts`; `ITraversalProvider` has new signatures with default methods, so
-a wrong signature still compiles and only fails at runtime.
+an implementation with the old signatures can compile and be silently ignored.
