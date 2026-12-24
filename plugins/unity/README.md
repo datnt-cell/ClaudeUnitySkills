@@ -16,6 +16,7 @@ Claude cũng tự chọn skill dựa trên `description`.
 | `unity-animation` | Mixamo/retarget, Animator, root motion, IK, Timeline, Cinemachine | ✓ |
 | `unity-2d` | Sprite/PPU, atlas, Tilemap, 2D light, platformer controller, camera 2D | |
 | `unity-astar` | A* Pathfinding Project 5.x: di chuyển, path, grid 2D/isometric, tag, bake/load graph, bọc A* sau interface | |
+| `unity-spine` | Spine (spine-unity 4.3): animation, event, skin, bone, SkeletonGraphic, import/PMA, tối ưu, nâng cấp từ 4.2 | |
 | `unity-gameplay` | AI, NavMesh, physics, state machine, projectile, pooling, DOTS, Netcode, Behavior | ✓ |
 | `unity-world` | Terrain, đảo procedural, ProBuilder, level, streaming | ✓ |
 | `unity-game-feel` | Cảm giác chơi: input buffer, coyote, hit stop, shake, juice, rubric chấm | |
