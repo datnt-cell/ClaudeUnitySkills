@@ -7,11 +7,11 @@ Bộ skill cho phát triển game Unity và sản xuất âm thanh.
 
 ```
 plugins/
-├── unity/    19 skill – mỗi skill một mảng Unity
+├── unity/    20 skill – mỗi skill một mảng Unity
 └── audio/     3 skill – tạo âm thanh, hậu kỳ, dựng video
 ```
 
-## unity (19)
+## unity (20)
 
 | Skill | Mảng |
 |---|---|
@@ -25,6 +25,7 @@ plugins/
 | `unity-vfx` | Particle, VFX Graph, overdraw |
 | `unity-animation` | Animator, root motion, IK, Timeline, Cinemachine |
 | `unity-2d` | Sprite, Tilemap, 2D light, platformer |
+| `unity-astar` | A* Pathfinding Project: AILerp/Seeker, grid 2D, tag, bake graph |
 | `unity-gameplay` | AI, NavMesh, physics, pooling, DOTS, Netcode |
 | `unity-world` | Terrain, ProBuilder, level, streaming |
 | `unity-game-feel` | Cảm giác chơi, juice, hit stop, shake |
